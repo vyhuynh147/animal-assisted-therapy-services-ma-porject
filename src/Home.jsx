@@ -6,7 +6,7 @@ import dogImg from "./dog.png";
             <Header/>
             <MainImg/>
             <Topic/>
-            <News/>
+            {/* <News/> */}
         </div>
     );
 }
@@ -46,13 +46,13 @@ function Topic () {
     );
 }
 
-function News () {
-  return (
-    <div className="News">
+// function News () {
+//   return (
+//     <div className="News">
        
-    </div>
-  );
-}
+//     </div>
+//   );
+// }
 
 
 
