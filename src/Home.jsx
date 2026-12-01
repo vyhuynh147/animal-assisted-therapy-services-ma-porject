@@ -36,12 +36,12 @@ function MainImg () {
 
 function Topic () {
     return (
-        <div className= "Topic">
+        <div className= "Topic" id = "kandhy">
             <h2> Connecting People Through Animals </h2>
             <p> At AATS MA, we believe that animals have a special way of bringing people comfort and happiness.
-              Through animal assisted therapy
-                we connect people with trained therapy animals to create meaningful experiences, build connections,
-                 and bring a little more joy to everyday life.</p>
+              <br/>Through animal assisted therapy we connect people with trained therapy animals to create meaningful experiences,
+              <br/>build connections, and bring a little more joy to everyday life.</p>
+            <img src = {dogImg} alt = ""/>
         </div>
     );
 }

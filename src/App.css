@@ -1,3 +1,5 @@
+
+
 h1 {
     font-size: 90px;
     border: 2px;
@@ -7,11 +9,15 @@ h1 {
 h2 {
     font-size: 35px;
     font-family:"Arial";
-    text-align:center;
-    color: green;
+    text-align: left;
+    color: rgb(255, 255, 255);
 }
 
-
+#kandhy {
+    background-color: #209d17;
+    text-align: left;
+    color: white;
+}
 /* Navigvation bar */
 
 .Navbar {
@@ -23,10 +29,11 @@ h2 {
     position: sticky;
     top: 0;
     z-index: 1000;
-    /* box-shadow: 0 10px 10px rgb(91, 67, 130); */
+    box-shadow: 0 10px 10px rgb(91, 67, 130);
 
     
 }
+
 
 .nav_container {
     display: flex;
