@@ -1,6 +1,5 @@
 
-
-h1 {
+/* h1 {
     font-size: 90px;
     border: 2px;
     text-align: center;
@@ -11,13 +10,9 @@ h2 {
     font-family:"Arial";
     text-align: left;
     color: rgb(255, 255, 255);
-}
+} */
 
-#kandhy {
-    background-color: #209d17;
-    text-align: left;
-    color: white;
-}
+
 /* Navigvation bar */
 
 .Navbar {
@@ -29,7 +24,7 @@ h2 {
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 10px 10px rgb(91, 67, 130);
+    box-shadow: 0 5px 5px rgb(24, 51, 44);
 
     
 }
@@ -86,19 +81,55 @@ h2 {
     height: 100%;
     object-fit: cover;
     display: block;
-}
 
-.Img_text {
+    
+}
+.Img_title {
     position: absolute;
-    top: 50%;
-    left: 50%;
+    top:40%;
+    left:50%;
     transform: translate(-50%, -50%);
     color: #ebebeb;
     text-align: center;
+    font-size: 44px;
     width:80%;
     z-index: 1;
 }
 
+.Img_text {
+    font-size: 20px;
+    text-align:center;
+    margin:0;
+}
+
+
+/* Topic */
+    
+
+.Topic_title1 {
+    color:black;
+    text-align:left;
+    padding-left: 20px;
+    font-size: 20px; 
+    background-color: rgb(52, 83, 52);
+}
+
+.Topic_text1 {
+    color:black;
+    text-align:left;
+    padding-left: 200px;
+    font-size: 20px;
+}
+
+.ImgNews{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 40px 90px;
+}
+
+
+/* News 1  */
 
 
 
