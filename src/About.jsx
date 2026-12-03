@@ -1,10 +1,11 @@
+import dogImg from "./dog.png";
 import Akcimg from "./akc.png";
 
 export function About() {
   return (
     <div className="About">
       <h1>About Animal Assisted Therapy Services MA</h1>
-      <ImgIntro/>
+      <Aboutmain_img/>
       <Intro/>
       <Mission/>
       <Teams/>
@@ -13,13 +14,13 @@ export function About() {
   );
 }
 
-function ImgIntro () {
-  return (
-    <div className="imgIntro">
-      <img src = {Akcimg} alt = "AKC image" className="img-intro" />
 
+function Aboutmain_img () {
+  return (
+    <div className="About_img">
+      <img src = {dogImg} alt = "About main image" className="aboutmain-img" />
     </div>
-  );
+  )
 }
 
 function Intro () {
@@ -29,6 +30,9 @@ function Intro () {
       <p> Animal Assisted Therapy Services MA is a 501c3 nonprofit organization dedicated to providing professional
          and compassionate therapy dog visits throughout Massachusetts.
          We also offer quality and informed dog training services to the local community. </p>
+         <div className="Img_intro">
+          <img src = {Akcimg} alt = "AKC image" className="img-intro" />
+         </div>
     </div>
   );
 }

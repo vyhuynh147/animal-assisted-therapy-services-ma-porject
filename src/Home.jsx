@@ -18,7 +18,7 @@ import aatsCanineImg from "./aats_canine.png";
 function Header() {
   return (
     <div className= "Header"> 
-      <title> Animal Assisted Therapy Services MA </title>
+      <title> Animal Assisted Therapy Services <br/> MA </title>
     </div>
   );
 }
@@ -73,7 +73,7 @@ function News () {
       </div>
     </div>
   );
-  
+
 }
 
 

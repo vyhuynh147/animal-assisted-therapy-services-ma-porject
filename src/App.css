@@ -81,7 +81,6 @@ h2 {
     height: 100%;
     object-fit: cover;
     display: block;
-
     
 }
 .Img_title {
@@ -127,6 +126,40 @@ h2 {
     align-items: center;
     padding: 40px 90px;
 }
+
+
+
+/* About page */
+
+.About_img {
+    position: relative;
+    width:100%;
+    height:600px;
+}
+.aboutmain_img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 /* News 1  */
