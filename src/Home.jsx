@@ -47,13 +47,13 @@ function Topic () {
                 <h2> Connecting People Through Animals </h2>
                 <div className="Topic_text1">
                   <p> At AATS MA, we believe that animals have a special way of bringing people comfort and happiness.
-                    <br/>Through animal assisted therapy we connect people with trained therapy animals to create meaningful experiences,
-                    <br/>build connections, and bring a little more joy to everyday life.</p>
-                    <img src = {dogPlushy} alt = "Dog News in worcter Red Sox" className="topic-img"/>
-                    <a href="https://www.theyankeexpress.com/2021/02/25/348443/aats-of-massachusetts-provides-canine-comfort-to-many"/>
-              </div>
+                    Through animal assisted therapy we connect people with trained therapy animals to create meaningful experiences,
+                    build connections, and bring a little more joy to everyday life.</p>
+                    <a href="https://www.theyankeexpress.com/2021/02/25/348443/aats-of-massachusetts-provides-canine-comfort-to-many" target="_blank"  rel="noopener noreferrer" />
+                    <img src = {dogPlushy} alt = "Dog News in worcester Red Sox" className="topic-img"/>
               </div>
             </div>
+          </div>
         </div> 
     );
 }
