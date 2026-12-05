@@ -4,6 +4,10 @@ import dogImg from "./dog.png";
 import dogWoofster from "./Dogwoofster.png";
 import aatsCanineImg from "./aats_canine.png";
 import puppyholycross from "./Dogholycross.png";
+import Dogtraining from "./gina.png";
+import Therapydog from "./therapydogtraining.png";
+import AnimalassistedImg from "./Animalassistedtherapy.png";
+
  
  export function Home () {
     return (
@@ -12,6 +16,8 @@ import puppyholycross from "./Dogholycross.png";
             <MainImg/>
             <Topic/>
             <News/>
+            <Schedule_homepage/>
+            <Services_homepage/>
         </div>
     );
 }
@@ -69,6 +75,7 @@ function News () {
     <div className="News">
       <div className="News_topic">
         <h2> News </h2>
+
         <div className="News_grid">
           <div className="News_card">
             <a href="https://www.theyankeexpress.com/2021/02/25/348443/aats-of-massachusetts-provides-canine-comfort-to-many" target="_blank"  rel="noopener noreferrer" className="News_link" >
@@ -76,6 +83,7 @@ function News () {
               <h3> AATS of Massachusetts provides canine comfort to many </h3>
             </a>  
           </div>
+
           <div className="News_card">
             <a href="https://magazine.holycross.edu/stories/inside-key-roles-therapy-dogs-play-and-campus" target="_blank" rel="noopener noreferrer" className="News_link">
               <img src= {puppyholycross} alt=" picture of the news HolyCross" className="News_img"/>
@@ -84,12 +92,61 @@ function News () {
             </a>
           </div>
         </div>
+        < div className="News_button_wrapper">
+          <Link to="/news" className="News_button"> More News </Link>
+        </div>           
       </div>
     </div>
   );
 }
 
 
+function Schedule_homepage () {
+  return (
+    <div className="Schedule_title">
+      <h2> Schedule a Therapy Dog Visit! </h2>
+      <div className="Schedule_text">
+        <p> Would you like to bring the comfort and joy of a therapy dog to community? </p>
+        <p> Get in touch with us to learn more about scheduling a visit! </p>
+      </div>
+
+      <div className="Schedule_button_homepage">
+        <Link to="/contact" className="Schedule_button"> Book Schedule </Link>
+      </div>
+    </div>
+  );
+}
+
+
+
+function Services_homepage () {
+  return (
+    <div className="Services_Homepage">
+
+      <div className="Services_header">
+        <h2> Services </h2>
+      </div>
+      <div className="Services_title ">
+        <div className=" Services_grid">
+          <div className="Services_card">
+             <img src= {Dogtraining} alt=" Picture of dog training class " className="Services_img"/>
+             <Link to= "/programs/dog-training" className="Services_link"> Dog Training Classes </Link>
+          </div>
+
+          <div className="Services_card">
+            <img src= {Therapydog} alt=" Picture of therapy dog traning" className="Services_img"/>
+            <Link to="/programs/therapy-dog-training" className="Services_link"> Therapy Dog Training</Link>
+          </div>
+
+          <div className="Services_card">
+            <img src= {AnimalassistedImg} alt="Picture of Animal assisted therapy " className="Services_img"/>
+            <Link to="/programs/animal-assisted-therapy" className="Services_link"> Animal Assisted Therapy</Link>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 
 

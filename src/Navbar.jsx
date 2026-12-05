@@ -14,13 +14,24 @@ export function Navbar() {
         
                 <ul className="nav_links">
                     <li><Link to="/"> Home </Link></li>
+
                     <li className="dropdown">
                         <Link to= "/aboutus"> About Us </Link>
                         <ul className="dropdown_menu">
                             <li><Link to= "/news"> News </Link></li>
                         </ul>
                     </li>
-                    <li><Link to= "/programs"> Programs </Link></li>
+
+                    <li className="dropdown1">
+                        <Link to= "/programs"> Programs </Link>
+
+                        <ul className="dropdown_menu1">
+                            <li><Link to="/programs/dog-training"> Dog Training Classes </Link></li>
+                            <li><Link to="/programs/therapy-dog-training"> Therapy Dog Training </Link></li>
+                            <li><Link to= "/programs/animal-assisted-therapy"> Animal Assisted Therapy </Link></li>
+                        </ul>
+                    </li>
+
                     <li><Link to= "/contact"> Contact Us </Link></li>
                 </ul>
 
