@@ -6,12 +6,11 @@
     background-color: white;
     align-items: center;
     padding:15px 30px;
-    margin-bottom: 20px;
+    /* margin-bottom: 0; */
     position: sticky;
     top: 0;
     z-index: 1000;
     box-shadow: 0 5px 5px rgb(24, 51, 44);
-
     
 }
 
@@ -27,11 +26,11 @@
 
 /* Logo  */
 .nav_logo {
-    height: 15px;
+    height: 85px;
     width:auto; 
     display:block;
-
 }
+
 
 .nav_links {
     display: flex;
@@ -47,11 +46,11 @@
     font-size: 19px;
     font-weight: 600;
     color: rgb(0, 0, 0);
-    transition: color 0.3 ease;
+    transition: all 0.3s ease;
 }
 
 .nav_links a:hover {
-    color: rgb(36, 88, 40);
+    color: rgb(93, 66, 66);
 }
 
 
@@ -67,12 +66,12 @@
     top:100%;
     left:0;
     background-color: white;
-    min-width: 150px;
+    min-width: 100px;
     list-style: none;
     padding:8px 0;
     margin:0;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    border-radius: 8px;
+    border-radius: 5px;
     z-index:1000;
 }
 
@@ -90,7 +89,7 @@
 }
 
 
-/* dropdown 1  */
+/* dropdown 1 - another page-subpage */
 
 .nav_links .dropdown1 {
     position: relative;
@@ -189,13 +188,13 @@
 
 /* text h2 */
 .Topic_text1 h2 {
-    font-size: 35px;
-    margin-bottom: 16px;
+    font-size: 50px;
+    margin-bottom: 20px;
 }
 
 /* text pargraph  */
 .Topic_text1 p {
-    font-size: 18px;
+    font-size: 20px;
     line-height: 1.8;
 }
 
@@ -205,28 +204,28 @@
     align-items: center; 
     justify-content: space-between;
     gap: 90px;
-    width: 90%;
+    width: 85%;
 } 
 
 /* news topic img size */
 .topic_img {
     width:100%;
     height:auto;
-    flex-shrink: 0; 
+    flex-shrink: 0;      /* never get squished */
     object-fit: cover;
     display: block;
-    border-radius: 10px;
+    border-radius: 20px;
     cursor: pointer;
 }
 
 /* image link */
 .Topic_link{
     flex:1;
-    max-width:420px;
+    max-width:500px; /* size of link img */
     display: block;
 }
 
-/* for every devices for screen */
+/* screen size for every devices */
 @media (max-width: 760px) {
     .ImgNews {
         flex-direction: column;
@@ -237,28 +236,31 @@
     }
     .topic-img {
         width: 100%;
-        max-width: 350px;
+        /* max-width: 350px; */
+        max-width: 500px;
     }
 }
 
 
 
 /* NEWS - HOME PAGE  */
-.News {
+/* .News {
     padding: 40px 20px;
-}
+} */
 
 .News_topic {
-    max-width: 1100px;
+    max-width: 1110px;
     margin:0 auto;
 
 }
 .News_topic h2{
-    text-align: left;
-    font-size: 45px;
-    margin-bottom: 24px;
+    text-align: center;
+    /* text-align: left; */
+    font-size: 65px;
+    
+    margin-bottom: 45px; /* it was 25px */ 
     text-align:center;
-    line-height:1.5;
+    line-height:1;
     color:rgb(66,111,66);
 
 }
@@ -266,7 +268,7 @@
 .News_grid {
     display:flex;
     justify-content: space-between;
-    gap:40px;
+    gap:80px;
 }
 .News_card {
     flex:1;
@@ -274,23 +276,18 @@
 
 .News_link {
     text-decoration: none;
-    color:inherit;
+    color:black;
     display: block;
 }
 
 .News_img {
     width: 100%;
-    height:280px;
+    height:300px; /* size height of img */
     object-fit: cover;
-    border-radius:10px;
+    border-radius:17px;
     display:block;
-    margin-bottom: 14px;
-    transition: transform 0.3s ease;
+    margin-bottom: 25px;
 }
-
-/* .News_link:hover .News_img {
-    transform: scale (2);
-} */
 
 
 .News_card h3 {
@@ -304,11 +301,11 @@
 
 .News_card p {
     font-size: 20px;
-    line-height: 1.5;
+    line-height: 1;
     text-align: center;
 }
 
-/* tu dong xep doc tren dien thoai  */
+/* Screen size on devices */
 @media (max-width: 760px) {
     .News_grid {
         flex-direction: column;
@@ -316,12 +313,14 @@
     }
 }
 
+
+
 /*  News button - HOME PAGE TO NEWS PAGE */
 .News_button_wrapper {
     width: 100%;
     display: flex;
     justify-content: center;
-    margin-top:35px;
+    margin-top:25px;
 }
 
 
@@ -334,30 +333,31 @@
     text-decoration: none;
     border-radius: 90px;
     cursor:pointer;
-    transition: background-color 0.3 ease, transform 02. ease;
+    transition: all 0.3s ease ;
+    border: solid 3px rgb(52, 83, 52);
+    margin-bottom:45px;
 }
 
 .News_button:hover {
-    background-color:purple;
-    transform: translateY(-2px);
+    background-color:white;
+    color: rgb(52, 83, 52);
 }
 
 
-/* Schedule Button - HOME PAGE TO CONTACT PAGE */
 
+/* Book Schedule  - HOME PAGE TO CONTACT PAGE */
 .Schedule_title {
     background-color: rgb(52, 83, 52);
     padding: 40px 20px;
-
 
 }
 
 .Schedule_title  h2{
     text-align: left;
-    font-size: 35px;
-    margin-bottom: 24px;
+    font-size: 40px;
+    margin-bottom: 24px;    /* it was 24px */
     text-align:center;
-    line-height:1.5;
+    line-height:2;
     color:rgb(255, 255, 255);
 }
 
@@ -368,6 +368,12 @@
     text-align:center;
     line-height:1;
 }
+
+.Schedule_text p {
+    color:white;
+}
+
+/* Schedule Button - HOME PAGE TO CONTACT PAGE */
 .Schedule_button_homepage {
     width: 100%;
     display: flex;
@@ -378,26 +384,29 @@
 
 .Schedule_button {
     background-color: white;
-    color:green;
+    color:rgb(52, 83, 52);
     padding: 12px 32px;
     font-size:20px;
     font-weight: 600px;
     text-decoration: none;
     border-radius: 90px;
     cursor:pointer;
-    transition: background-color 0.3 ease, transform 0.2s ease;
+    transition: all 0.3s ease;
+    border: solid 3px white;
+    
+
+
 }
 
 .Schedule_button:hover {
-    background-color: purple;
-    transform: translateY(-2px);
+    /* background-color: rgb(83, 52, 83); */
+    background-color: rgb(52, 83, 52);
+    color:white;
 }
 
 
 
 /* SERVICES _ HOME PAGE  */
-
-
 .Services_Homepage {
     /* padding: 50px 20px; */
     background-color: white;
@@ -462,7 +471,7 @@
 
 .Services_link:hover {
     opacity: 0.98;
-    color:purple;
+    color:rgb(36, 20, 36);
 }
 
 

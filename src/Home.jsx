@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import dogImg from "./dog.png";
-// import dogPlushy from "./dog_plushy.png";
 import dogWoofster from "./Dogwoofster.png";
 import aatsCanineImg from "./aats_canine.png";
 import puppyholycross from "./Dogholycross.png";
@@ -105,6 +104,7 @@ function Schedule_homepage () {
   return (
     <div className="Schedule_title">
       <h2> Schedule a Therapy Dog Visit! </h2>
+      
       <div className="Schedule_text">
         <p> Would you like to bring the comfort and joy of a therapy dog to community? </p>
         <p> Get in touch with us to learn more about scheduling a visit! </p>

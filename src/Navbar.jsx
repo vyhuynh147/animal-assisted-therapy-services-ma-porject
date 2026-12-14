@@ -6,9 +6,9 @@ export function Navbar() {
         <nav className = "Navbar"> 
             <div className="nav_container">
 
-                <div className="Logo">
+                <div className="nav_logo">
                     <Link to= "/">
-                        <img src = {logo} alt = "assma logo" className="Logo" />
+                        <img src = {logo} alt = "assma logo" className="Logo"/>
                     </Link>
                 </div>
         
