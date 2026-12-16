@@ -17,6 +17,7 @@ import AnimalassistedImg from "./Animalassistedtherapy.png";
             <News/>
             <Schedule_homepage/>
             <Services_homepage/>
+            <Partnership/>
         </div>
     );
 }
@@ -104,7 +105,7 @@ function Schedule_homepage () {
   return (
     <div className="Schedule_title">
       <h2> Schedule a Therapy Dog Visit! </h2>
-      
+
       <div className="Schedule_text">
         <p> Would you like to bring the comfort and joy of a therapy dog to community? </p>
         <p> Get in touch with us to learn more about scheduling a visit! </p>
@@ -143,6 +144,17 @@ function Services_homepage () {
             <Link to="/programs/animal-assisted-therapy" className="Services_link"> Animal Assisted Therapy</Link>
           </div>
         </div>
+      </div>
+    </div>
+  );
+}
+
+
+function Partnership () {
+  return (
+    <div className="Partner_homepage">
+      <div className= "Partner_header">
+        <h2> Partnerships </h2>
       </div>
     </div>
   );

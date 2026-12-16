@@ -1,10 +1,11 @@
-import dogImg from "./dog.png";
+// import dogImg from "./dog.png";
 import Akcimg from "./akc.png";
 import Ginatrainer from "./gina.png";
 import Kimlead from "./Kim.png";
 import Julietrainer from "./julie.png";
 import AkcStar from "./starpuppy.png";
 import Akccanine from "./Akccgc.png";
+import polarImg from "./Polarimg.png";
 
 export function About() {
   return (
@@ -24,7 +25,8 @@ export function About() {
 function Aboutmain_img () {
   return (
     <div className="About_img">
-      <img src = {dogImg} alt = "About main image" className="Aboutmain_img" />
+          <img src = {polarImg} alt = "About main image" className="Aboutmain_img" />
+      {/* <img src = {dogImg} alt = "About main image" className="Aboutmain_img" /> */}
       <div className="Aboutimg_title">
         <h1> About Animal Assisted Therapy Services Massachusetts </h1>
       </div>

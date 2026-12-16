@@ -26,11 +26,15 @@
 
 /* Logo  */
 .nav_logo {
-    height: 85px;
+    max-height: 70px;
     width:auto; 
     display:block;
 }
 
+.Logo{
+    max-width: 100%;
+    max-height: 70px;
+  }
 
 .nav_links {
     display: flex;
@@ -53,6 +57,17 @@
     color: rgb(93, 66, 66);
 }
 
+.nav_menu .active {
+    background-color: #ebebeb;
+    top: 100%;
+    opacity: 1;
+    transition: all 0.5s ease;
+    z-index: 99;
+    height: 50vh;
+    font-size: 1.6rem;
+}
+
+
 
 
 /* navbar sub page - News page */
@@ -66,7 +81,7 @@
     top:100%;
     left:0;
     background-color: white;
-    min-width: 100px;
+    min-width: 150px;
     list-style: none;
     padding:8px 0;
     margin:0;
@@ -84,13 +99,13 @@
     display:block;
     padding: 10px 18px;
     text-decoration: none;
-    font-size: 17px;
+    font-size: 18px;
     text-align: left;
+    white-space: nowrap;
 }
 
 
 /* dropdown 1 - another page-subpage */
-
 .nav_links .dropdown1 {
     position: relative;
 }
@@ -127,9 +142,7 @@
 
 
 
-
-
-
+/* --------------------------------------------- */
 
 
 /* Img half with text main - home page */
@@ -334,13 +347,13 @@
     border-radius: 90px;
     cursor:pointer;
     transition: all 0.3s ease ;
-    border: solid 3px rgb(52, 83, 52);
+    /* border: solid 3px rgb(52, 83, 52); */
     margin-bottom:45px;
 }
 
 .News_button:hover {
-    background-color:white;
-    color: rgb(52, 83, 52);
+    background-color:black;
+    color: white;
 }
 
 
@@ -393,7 +406,7 @@
     cursor:pointer;
     transition: all 0.3s ease;
     border: solid 3px white;
-    
+
 
 
 }
@@ -420,7 +433,7 @@
 
 .Services_header h2 {
     color:rgb(31, 74, 31);
-    font-size: 40px;
+    font-size: 50px;
     text-align: center;
     margin: 0;
 }
@@ -475,11 +488,28 @@
 }
 
 
-/* xep 1 coc trn dien thoai */
+/* Screen size on devices */
 @media(max-width:760px) {
     .Services_grid {
         grid-template-columns: 1fr;
     }
+}
+
+
+/* PARTNERSHIPS - HOME PAGE */
+
+.Partner_homepage {
+    /* padding: 0 20px 30px 20px; */
+    padding: 40px;
+    background-color: whitesmoke;
+  
+}
+
+.Partner_header {
+    padding: 0 20px 30px 20px;
+    color: rgb(13, 51, 13);
+    font-size: 35px;
+    text-align: center;
 }
 
 
@@ -493,6 +523,12 @@
 
 
 
+
+
+
+
+
+/* -------------------------------------------- */
 
 /* ABOUT PAGE */
 
@@ -515,9 +551,10 @@
     top:40%;
     left:50%;
     transform: translate(-50%, -50%);
-    color: #ebebeb;
+    color: rgb(255, 255, 255);
+    /* color: #ebebeb; */
     text-align: center;
-    font-size: 44px;
+    font-size: 40px;
     width:80%;
     z-index: 1;
 }

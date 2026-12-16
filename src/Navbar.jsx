@@ -17,8 +17,11 @@ export function Navbar() {
 
                     <li className="dropdown">
                         <Link to= "/aboutus"> About Us </Link>
+
                         <ul className="dropdown_menu">
-                            <li><Link to= "/news"> News </Link></li>
+                            <li><Link to="/aboutus/director"> President & Director </Link></li>
+                            <li><Link to= "/aboutus/news"> News </Link></li>
+                            <li><Link to= "/aboutus/pawpals"> Paw Pals </Link></li>
                         </ul>
                     </li>
 
