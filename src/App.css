@@ -1,19 +1,64 @@
-
 /* Navigvation bar */
-
 .Navbar {
     display: flex;
     background-color: white;
     align-items: center;
     padding:15px 30px;
-    /* margin-bottom: 0; */
+    margin-bottom: 0;
     position: sticky;
     top: 0;
     z-index: 1000;
     box-shadow: 0 5px 5px rgb(24, 51, 44);
     
 }
+.hamburger {
+    display: none; /* Hide the button */
+    background: none; /* Remove its background. */
+    border: none; /* Remove border. */
+    cursor: pointer; /* Show the button is clickable. */
+}
 
+.hamburger span {
+    display: block; 
+    width: 28px; 
+    height: 3px; /* each line's thickness. */
+    background-color: darkgreen; 
+    margin: 5px 0; 
+}
+
+@media (max-width: 760px) { 
+
+    .hamburger {
+        display: block; 
+    }
+
+    .nav_container { 
+        flex-wrap: wrap; 
+    }
+
+    
+    .nav_links { /*  mobile navigation menu. */
+        display: flex; 
+        flex-direction: column; 
+        align-items: flex-start; 
+        width: 100%; 
+        gap: 10px; 
+
+        max-height: 0; 
+        overflow: hidden; 
+        opacity: 0; 
+        padding: 0; 
+        transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.4s ease; /* open and closed smooth */
+    }
+
+    .nav_links.active {
+        max-height: 600px;
+        opacity: 1;
+        padding: 15px 0; 
+    }
+
+
+} 
 
 .nav_container {
     display: flex;
@@ -66,8 +111,6 @@
     height: 50vh;
     font-size: 1.6rem;
 }
-
-
 
 
 /* navbar sub page - News page */
@@ -167,7 +210,7 @@
     transform: translate(-50%, -50%);
     color: #ebebeb;
     text-align: center;
-    font-size: 44px;
+    font-size: 40px;
     width:80%;
     z-index: 1;
 }
@@ -310,7 +353,14 @@
     text-align: center;
     color:rgb(66, 111, 66);
 }
-
+/* 
+.News_card h3 .p {
+    font-size:20px;
+    margin-bottom: 8px;
+    line-height: 2;
+    text-align: center;
+    color:rgb(66, 111, 66);
+} */
 
 .News_card p {
     font-size: 20px;

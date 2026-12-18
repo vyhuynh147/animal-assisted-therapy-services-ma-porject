@@ -81,6 +81,7 @@ function News () {
             <a href="https://www.theyankeexpress.com/2021/02/25/348443/aats-of-massachusetts-provides-canine-comfort-to-many" target="_blank"  rel="noopener noreferrer" className="News_link" >
               <img src={aatsCanineImg} alt="picture of the newsAATS of Massachusetts canine "className="News_img"/>
               <h3> AATS of Massachusetts provides canine comfort to many </h3>
+              <p> An AaTs Therapy Dog Team visits surgical residents at UMass</p>
             </a>  
           </div>
 
